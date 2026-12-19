@@ -1,5 +1,5 @@
 CC := gcc
-FLAGS := -Wall -Wextra -g -O2 -MMD -MP
+FLAGS := -Wall -Wextra -g -O2 -MMD -MP -Isrc -Isrc/common
 
 SRC_DIR := src
 BUILD_DIR := build
